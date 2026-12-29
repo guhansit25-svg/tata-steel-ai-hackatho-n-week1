@@ -1,0 +1,6 @@
+question,topic,user_answer,expected_answer,correct
+1,Python output,8,8,TRUE
+2,Python data type for text,str,str,TRUE
+3,if statement purpose,Make a decision,Make a decision,TRUE
+4,CSV meaning,Computer Stored Variables,Comma-Separated Values,FALSE
+5,Missing value in list,None,None,TRUE
